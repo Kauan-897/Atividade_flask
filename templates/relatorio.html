@@ -1,0 +1,7 @@
+<h2>Relatório de Matrículas</h2>
+<ul>
+  {% for item in relatorio %}
+    <li>{{ item.aluno }} está matriculado em {{ item.curso }}</li>
+  {% endfor %}
+</ul>
+<a href="{{ url_for('index') }}">Voltar</a>

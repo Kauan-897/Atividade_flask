@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Escola</title></head>
+<body>
+  <h1>Bem-vindo à Escola</h1>
+  <ul>
+    <li><a href="{{ url_for('listar_alunos') }}">Alunos</a></li>
+    <li><a href="{{ url_for('novo_aluno') }}">Cadastrar Aluno</a></li>
+    <li><a href="{{ url_for('relatorio') }}">Relatório de Matrículas</a></li>
+  </ul>
+</body>
+</html>
